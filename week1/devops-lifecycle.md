@@ -1,6 +1,6 @@
 # DevOps Lifecycle
 
-DevOps is a continuous process that helps teams build, test, deploy, and improve software efficiently. It is made up of 8 main phases:
+DevOps is a powerful continuous delivery methodology used in modern engineering.
 
 ---
 
