@@ -1,6 +1,8 @@
 # DevOps Lifecycle
+DevOps is a set of practices that combines software development and IT operations to shorten the development lifecycle.
 
-DevOps is a powerful continuous delivery methodology used in modern engineering.
+It focuses on collaboration, automation, continuous integration, and continuous delivery to improve software quality and delivery speed.
+
 
 ---
 
